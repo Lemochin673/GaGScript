@@ -1,0 +1,8 @@
+local function ScreenGui()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Lemochin673/GaGScript/refs/heads/main/LoadingScreen.txt"))()
+end
+local function Script()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/xeroson/GaGScript/refs/heads/main/GaGScript.txt"))()
+end
+task.spawn(Script)
+task.spawn(ScreenGui)
